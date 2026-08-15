@@ -35,7 +35,7 @@ function randImageSrc(imgCatKey: string, imgIndex: number) {
 export default function GamePanel() {
     const router = useRouter();
     const query = router.query;
-    const level = Number(query.level) || 1;
+    const level = Number(query.level) || 2;
     const time = Number(query.time) || 30;
     let imageSet: IImageKey = IImageKey.sport;
     if (typeof query.imageSet === "string" && query.imageSet in IImageKey) {
